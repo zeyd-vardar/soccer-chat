@@ -3,6 +3,7 @@
 Production-oriented Flutter live football community MVP.
 
 [![Flutter CI](https://github.com/zeyd-vardar/soccer-chat/actions/workflows/flutter_ci.yml/badge.svg)](https://github.com/zeyd-vardar/soccer-chat/actions/workflows/flutter_ci.yml)
+[![Web Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2ea44f)](https://zeyd-vardar.github.io/soccer-chat/)
 ![Flutter](https://img.shields.io/badge/Flutter-3.44.8-02569B?logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-3.12.2-0175C2?logo=dart)
 ![Supabase](https://img.shields.io/badge/Supabase-Realtime%20%2B%20RLS-3FCF8E?logo=supabase)
@@ -83,6 +84,8 @@ Devam Et** on Login.
 Guest sessions are explicitly separate from Supabase users and are read-only.
 Sending messages, team selection, notifications, and profile customization
 require a real account. Guest preference persistence can be configured in `.env`:
+
+**Live portfolio demo:** https://zeyd-vardar.github.io/soccer-chat/
 
 ```dotenv
 GUEST_MODE_ENABLED=true
