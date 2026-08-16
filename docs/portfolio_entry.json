@@ -1,0 +1,31 @@
+{
+  "slug": "soccer-chat",
+  "title": "SoccerChat",
+  "subtitle": "Live Football Community MVP",
+  "summary": "A production-oriented Flutter MVP with multi-league match rooms, secure Supabase Realtime chat, read-only guest browsing and an FCM-ready notification pipeline.",
+  "platforms": ["iOS", "Android"],
+  "technologies": [
+    "Flutter",
+    "Dart",
+    "Riverpod",
+    "GoRouter",
+    "Supabase",
+    "PostgreSQL",
+    "Realtime",
+    "Firebase Cloud Messaging"
+  ],
+  "highlights": [
+    "Feature-first Clean Architecture",
+    "Database-enforced chat cooldown",
+    "Cursor pagination and realtime deduplication",
+    "Central guest/authenticated permission policy",
+    "Replaceable football data provider"
+  ],
+  "repository": "https://github.com/zeyd-vardar/soccer-chat",
+  "caseStudy": "docs/portfolio_case_study.md",
+  "images": [
+    "docs/screenshots/login.png",
+    "docs/screenshots/home.png",
+    "docs/screenshots/match-room.png"
+  ]
+}

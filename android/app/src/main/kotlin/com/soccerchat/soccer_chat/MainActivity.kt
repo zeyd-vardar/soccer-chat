@@ -1,0 +1,5 @@
+package com.soccerchat.soccer_chat
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
